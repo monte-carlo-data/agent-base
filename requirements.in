@@ -1,3 +1,6 @@
+# A minimum, so consumers can raise boto3 (e.g. for a botocore security fix). This repo's
+# tested version is the one locked in requirements.txt: recompile with --upgrade-package,
+# never a blanket --upgrade, until a boto3 upgrade is done and tested as its own change.
 boto3>=1.35.87
 dataclasses-json==0.6.7
 requests>=2.32.4 # Upgraded in VULN-616
